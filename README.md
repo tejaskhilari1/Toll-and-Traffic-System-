@@ -1,2 +1,9 @@
-# Toll-and-Traffic-System-
-🚦 Smart Toll Collection &amp; Traffic Management System is a full-stack web application developed using HTML, CSS, JavaScript, and Python (Flask). This project simulates a real-world toll plaza system integrated with traffic signal control and digital payment features.
+🚀 Features
+🚗 Vehicle number input & type selection
+💰 Automatic toll calculation
+📱 QR Code-based payment simulation
+🧾 PDF receipt generation
+🚦 Traffic light control system
+🔁 Conditional redirection (only on GREEN signal)
+🗄️ SQLite database integration
+🔐 Admin dashboard to view transactions
