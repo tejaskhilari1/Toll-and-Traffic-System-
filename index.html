@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Toll System</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<h1>🚦 Toll & Traffic System</h1>
+
+<div class="card">
+    <h2>Toll Payment</h2>
+
+    <input type="text" id="number" placeholder="Vehicle Number"><br><br>
+
+    <select id="vehicle">
+        <option value="car">Car</option>
+        <option value="bike">Bike</option>
+        <option value="truck">Truck</option>
+    </select><br><br>
+
+    <button onclick="payToll()">Pay Toll</button>
+
+    <p id="result"></p>
+</div>
+
+<div class="card">
+    <h2>QR Payment</h2>
+    <img id="qr" width="150">
+</div>
+
+<div class="card">
+    <h2>Traffic Light</h2>
+    <div id="light" class="red"></div>
+
+    <button onclick="changeLight('RED')">Red</button>
+    <button onclick="changeLight('YELLOW')">Yellow</button>
+    <button onclick="changeLight('GREEN')">Green</button>
+</div>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>
